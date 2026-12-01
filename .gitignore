@@ -1,0 +1,8 @@
+**/ai-access-private/
+.env
+.env.*
+request.json
+search.json
+note.json
+__pycache__/
+*.pyc
